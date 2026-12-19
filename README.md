@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**OrsiSystems/OrsiSystems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# OrsiSystems
 
-Here are some ideas to get you started:
+**Independent Technology Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Evidence over assumptions. Performance over promises.*
+
+## About
+
+OrsiSystems is an independent, AI-assisted development initiative exploring applied artificial intelligence, computational efficiency, autonomous systems, and quantitative research.
+
+## Projects in Development
+
+| Project | Research Focus |
+|---|---|
+| LAMQ Studio | On-device AI inference and agentic workflows |
+| LAMQ Research | Experimental language model architectures |
+| EDGE | Quantitative market research and simulation |
+
+## Areas of Focus
+
+- Local language model inference
+- Resource-efficient computing
+- Autonomous AI agents
+- Experimental model architectures
+- Quantitative research
+- Performance benchmarking
+
+## Development Philosophy
+
+- Data-driven decision making
+- Reproducible experimentation
+- Continuous iteration
+- Transparent documentation
+- Human-directed, AI-assisted engineering
+
+---
+
+**Build. Measure. Learn. Iterate.**
